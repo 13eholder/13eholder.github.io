@@ -281,7 +281,7 @@
   </url>
   
   <url>
-    <loc>https://13eholder.github.io/tags/index.html</loc>
+    <loc>https://13eholder.github.io/tags/</loc>
     
     <lastmod>2026-01-31</lastmod>
     
@@ -290,7 +290,7 @@
   </url>
   
   <url>
-    <loc>https://13eholder.github.io/categories/index.html</loc>
+    <loc>https://13eholder.github.io/categories/</loc>
     
     <lastmod>2026-01-31</lastmod>
     
@@ -299,7 +299,7 @@
   </url>
   
   <url>
-    <loc>https://13eholder.github.io/about/index.html</loc>
+    <loc>https://13eholder.github.io/about/</loc>
     
     <lastmod>2026-01-31</lastmod>
     
@@ -317,6 +317,13 @@
 
   
   <url>
+    <loc>https://13eholder.github.io/tags/%E5%89%8D%E6%96%B9%E7%9A%84%E8%B7%AF/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://13eholder.github.io/tags/Kubernetes/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
@@ -332,13 +339,6 @@
   
   <url>
     <loc>https://13eholder.github.io/tags/%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93/</loc>
-    <lastmod>2026-12-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://13eholder.github.io/tags/%E5%89%8D%E6%96%B9%E7%9A%84%E8%B7%AF/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -452,14 +452,14 @@
 
   
   <url>
-    <loc>https://13eholder.github.io/categories/%E9%9A%8F%E6%83%B3/</loc>
+    <loc>https://13eholder.github.io/categories/%E6%9D%82%E8%B0%88/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://13eholder.github.io/categories/%E6%9D%82%E8%B0%88/</loc>
+    <loc>https://13eholder.github.io/categories/%E9%9A%8F%E6%83%B3/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>

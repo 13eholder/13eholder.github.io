@@ -1,0 +1,69 @@
+# 旁观者的窗口
+
+> 存储、系统、Agent、投资以及人生体悟
+
+## Site Info
+
+- Author: 13eholder
+- Home: https://13eholder.github.io/
+- About: https://13eholder.github.io/about/
+- Archives: https://13eholder.github.io/archives/
+- RSS/Atom Feed: https://13eholder.github.io/atom.xml
+- Sitemap: https://13eholder.github.io/sitemap.xml
+
+## Articles (31 posts)
+
+### 分布式系统
+
+- [KubeFoundation-大规模K8S负载压测与缓存消融分析](https://13eholder.github.io/2026/12/30/KubeFoundation-%E5%A4%A7%E8%A7%84%E6%A8%A1K8S%E8%B4%9F%E8%BD%BD%E5%8E%8B%E6%B5%8B%E4%B8%8E%E7%BC%93%E5%AD%98%E6%B6%88%E8%9E%8D%E5%88%86%E6%9E%90/) (2026-12-30): 对比 KubeFoundation 与三节点 etcd 的读写性能，分析 Kubernetes 扩容和滚动更新中的延迟与吞吐瓶颈，并通过消融测试估算前端缓存与 FoundationDB 页缓存的容量配比。
+- [KubeFoundation-架构设计与主要工作流](https://13eholder.github.io/2026/12/22/KubeFoundation-%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E4%B8%BB%E8%A6%81%E5%B7%A5%E4%BD%9C%E6%B5%81/) (2026-12-22): 介绍 KubeFoundation 如何在 FoundationDB 上实现 etcd 的范围读取、Watch、CAS 事务、压缩与租约回收，分析缓存、分片并行和投机预取的性能取舍与适用边界。
+- [KubeFoundation-FoundationDB特性与元数据设计](https://13eholder.github.io/2026/12/22/KubeFoundation-FoundationDB%E7%89%B9%E6%80%A7%E4%B8%8E%E5%85%83%E6%95%B0%E6%8D%AE%E8%AE%BE%E8%AE%A1/) (2026-12-22): 从 FoundationDB 的事务机制与存储限制出发，介绍 KubeFoundation 如何用 Versionstamp 表示 etcd 版本号，并通过六个子空间组织最新元数据、历史版本、Watch 变更日志、前缀计数、集群元数据和租约索引。
+- [KubeFoundation-K8S负载下的etcd性能测试](https://13eholder.github.io/2026/12/16/KubeFoundation-K8S%E8%B4%9F%E8%BD%BD%E4%B8%8B%E7%9A%84etcd%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95/) (2026-12-16): 在三节点 etcd 集群上对比 Kubernetes 扩容和全量滚动更新，分析 Pod 对象大小、节点续租和删除请求放大如何影响尾延迟、存储空间与集群承载规模。
+- [KubeFoundation-K8S使用的Etcd api-subset 分析](https://13eholder.github.io/2026/12/03/KubeFoundation-K8S%E4%BD%BF%E7%94%A8%E7%9A%84Etcd%20api-subset%20%E5%88%86%E6%9E%90/) (2026-12-03): 结合 Kubernetes 存储栈源码与真实请求日志，梳理 kube-apiserver 依赖的 etcd API 子集、负载特征与错误契约，分析基于 FoundationDB 构建兼容层的设计取舍。
+- [深入浅出etcd--02 接口与功能](https://13eholder.github.io/2026/11/28/%E6%B7%B1%E5%85%A5%E6%B5%85%E5%87%BAetcd--02%20%E6%8E%A5%E5%8F%A3%E4%B8%8E%E5%8A%9F%E8%83%BD/) (2026-11-28): 从 etcd 的项目定位与多版本数据模型出发，梳理 KV、Watch 与 Lease 接口，分析 CAS 事务、Watch 事件推送链路及慢消费者的状态转换机制。
+- [深入浅出etcd--01 系统架构](https://13eholder.github.io/2026/11/10/%E6%B7%B1%E5%85%A5%E6%B5%85%E5%87%BAetcd--01%20%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84/) (2026-11-10): 从源码梳理 etcd 的模块分层与核心接口，追踪写入请求经过 Raft 共识、MVCC 存储与 Watch 推送的流程，并分析 ReadIndex 如何保障线性一致性读取。
+- [KubeFoundation-基于FoundationDB构建Etcd兼容层](https://13eholder.github.io/2026/11/08/KubeFoundation-%E5%9F%BA%E4%BA%8EFoundationDB%E6%9E%84%E5%BB%BAEtcd%E5%85%BC%E5%AE%B9%E5%B1%82/) (2026-11-08): KubeFoundation 系列开篇：结合 etcd 基准测试与 Kubernetes 集群实测，分析单 Raft 组、bbolt 和突发写入带来的存储瓶颈，探讨基于 FoundationDB 构建 etcd 兼容层的动机。
+- [分布式系统探幽-Raft](https://13eholder.github.io/2026/09/11/%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E6%8E%A2%E5%B9%BD-Raft/) (2026-09-11): 推导 Raft 安全性，分析配置变更与复制状态机的实现要点
+- [分布式系统探幽-建模与挑战](https://13eholder.github.io/2026/07/14/%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E6%8E%A2%E5%B9%BD-%E5%BB%BA%E6%A8%A1%E4%B8%8E%E6%8C%91%E6%88%98/) (2026-07-14): 分布式系统中系统建模与一致性问题的挑战
+- [分布式系统探幽-时间与顺序](https://13eholder.github.io/2026/06/28/%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E6%8E%A2%E5%B9%BD-%E6%97%B6%E9%97%B4%E4%B8%8E%E9%A1%BA%E5%BA%8F/) (2026-06-28): 分布式系统中时间与顺序的探讨
+
+### KV
+
+- [bbolt源码剖析](https://13eholder.github.io/2026/06/15/bbolt/) (2026-06-15): B+树磁盘存储bbolt源码剖析。
+- [Mini-LSM Week2 Day 5,6,7](https://13eholder.github.io/2026/05/03/Mini-LSM-Week2-Day-5-6-7/) (2026-05-03): Mini-LSM Week2 Day 5-7, 实现Manifest、WAL、WriteBacth、CRC以及崩溃重启
+- [Mini-LSM Week2 Day 1,2,3,4](https://13eholder.github.io/2026/05/03/Mini-LSM-Week2-Day-1-2-3-4/) (2026-05-03): Mini-LSM Week2 Day 1-4,实现全量压缩、层级压缩、分层压缩、简单层级压缩算法
+- [Mini-LSM Week1 Day 5,6,7](https://13eholder.github.io/2026/05/03/Mini-LSM-Week1-Day-5-6-7/) (2026-05-03): Mini-LSM第一周第五六七天内容，介绍TwoMergeIterator、FlushMemTable、布隆过滤器和前缀编码实现
+- [Mini-LSM Week1 Day3 Day4](https://13eholder.github.io/2026/04/06/Mini-LSM-Week1-Day3-Day4/) (2026-04-06): Mini-LSM第一周第三四天内容，介绍Block和SST编码实现
+- [Mini-LSM Week1 Day2](https://13eholder.github.io/2026/04/03/Mini-LSM-Week1-Day2/) (2026-04-03): Mini-LSM第一周第二天内容，讲解迭代器抽象和实现
+- [Mini-LSM Week1 Day1](https://13eholder.github.io/2026/04/03/Mini-LSM-Week1-Day1/) (2026-04-03): Mini-LSM第一周第一天内容，重点解析Memtable并发控制
+- [Mini-LSM 序章](https://13eholder.github.io/2026/04/03/Mini-LSM-%E5%BA%8F%E7%AB%A0/) (2026-04-03): Mini-LSM项目介绍，一个LSM-Tree存储引擎学习项目
+
+### 杂谈
+
+- [3月随想](https://13eholder.github.io/2026/03/13/3%E6%9C%88%E9%9A%8F%E6%83%B3/) (2026-03-13): 关于学习、接口设计和人生感悟的杂谈
+- [第二种选择](https://13eholder.github.io/2026/03/03/%E7%AC%AC%E4%BA%8C%E7%A7%8D%E9%80%89%E6%8B%A9/) (2026-03-03): AWS服务+Claude中断后对我的影响
+- [挣扎中前行](https://13eholder.github.io/2026/03/01/%E6%8C%A3%E6%89%8E%E4%B8%AD%E5%89%8D%E8%A1%8C/) (2026-03-01): 研究生阶段的方向迷茫和AI时代的焦虑
+- [序章](https://13eholder.github.io/2026/01/29/%E5%BA%8F%E7%AB%A0/) (2026-01-29): 为什么我开始写博客了
+
+### Linux Kernel
+
+- [f2fs解析-1-元数据布局](https://13eholder.github.io/2026/03/12/f2fs%E8%A7%A3%E6%9E%90-1-%E5%85%83%E6%95%B0%E6%8D%AE%E5%B8%83%E5%B1%80/) (2026-03-12): 详细解析F2FS文件系统的磁盘布局和元数据结构
+- [f2fs解析-0-环境配置与阅读建议](https://13eholder.github.io/2026/03/12/f2fs%E8%A7%A3%E6%9E%90-0-%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE%E4%B8%8E%E9%98%85%E8%AF%BB%E5%BB%BA%E8%AE%AE/) (2026-03-12): F2FS文件系统学习指南，包括环境配置和代码阅读建议
+- [QEMU ENABLE CXL 3.0](https://13eholder.github.io/2026/02/04/QEMU-ENABLE-CXL-3-0/) (2026-02-04): QEMU启用CXL 3.0的配置方法和工具使用
+- [QEMU CXL 模拟环境搭建](https://13eholder.github.io/2026/01/31/QEMU-CXL-%E6%A8%A1%E6%8B%9F%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA/) (2026-01-31): 使用QEMU模拟CXL设备的环境搭建指南
+
+### 随想
+
+- [2026年终总结](https://13eholder.github.io/2026/12/30/2026%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93/) (2026-12-30): 回顾 2026 年围绕 KubeFoundation 的研究与实现，记录项目进展、性能验证和阶段性思考。
+
+### 论文阅读
+
+- [重读BigTable](https://13eholder.github.io/2026/07/28/%E9%87%8D%E8%AF%BBBigTable/) (2026-07-28): 讨论BigTable的逻辑存储格式、物理存储格式和分布式控制
+
+### Rust
+
+- [最后一次学习Rust:模块、可见性与工作区](https://13eholder.github.io/2026/07/18/%E6%9C%80%E5%90%8E%E4%B8%80%E6%AC%A1%E5%AD%A6%E4%B9%A0Rust-%E6%A8%A1%E5%9D%97%E3%80%81%E5%8F%AF%E8%A7%81%E6%80%A7%E4%B8%8E%E5%B7%A5%E4%BD%9C%E5%8C%BA/) (2026-07-18): 探索Rust如何合理高效地组织代码，理解模块、可见性与工作区的概念与实践
+
+### 人机协同
+
+- [Project Explore Skill](https://13eholder.github.io/2026/04/02/Project-Explore-Skill/) (2026-04-02): 项目探索技能介绍，系统化分析代码仓库的方法论
