@@ -11,10 +11,20 @@
 - RSS/Atom Feed: https://13eholder.github.io/atom.xml
 - Sitemap: https://13eholder.github.io/sitemap.xml
 
+## Open Source Projects
+
+- [KubeFoundation](https://github.com/13eholder/KubeFoundation): 基于 FoundationDB 7.3 构建的 Rust etcd 兼容层，实现 Kubernetes（`kube-apiserver`）所需的 etcd v3 协议子集；在 3 节点本地 NVMe FDB 集群上实测支撑 50,000 节点与 100 万 Pod 的大规模集群扩容与滚动更新。
+- [etcd_k8s_toolkit](https://github.com/13eholder/etcd_k8s_toolkit): 面向真实 Kubernetes 负载的 Rust etcd 评估与压测工具链：包含抓取转发 K8s 流量的 gRPC 代理 `etcd_proxy`（JSONL 日志）与按真实读写模式和键值形态施压的 `etcd_k8s_bench`。
+- [vmbolt](https://github.com/13eholder/vmbolt): 针对 Kubernetes 与 etcd 场景重构的纯内存 `bbolt` 分支（Go），以内存节点图替代磁盘 mmap，保留原版 B+Tree 事务与 Bucket/Cursor API 语义，并支持 BMSP 格式按需快照。
+- [acrondb](https://github.com/13eholder/acrondb): Rust 编写的极简、稳定、可靠的嵌入式 LSM-Tree KV 存储引擎，支持 MVCC 快照读与可串行化事务、WAL 预写日志、Manifest 崩溃恢复、Bloom Filter 及 Leveled/Tiered 后台 Compaction。
+- [Modern-Cpp-Skills](https://github.com/13eholder/Modern-Cpp-Skills): 现代 C++ Agent Skills 合集（15+ 主题），覆盖所有权与生命周期、智能指针、并发、错误处理、性能优化与常见反模式，并内置 `cpp-skill-creator` 用于生成自定义 C++20/项目技能。
+- [zflow](https://github.com/13eholder/zflow): 面向基础架构工程（分布式系统、存储、网络）的生产级 Agent 技能集合（15 项技能），提供 `/spec`、`/plan`、`/ship` 关键关卡命令与接口设计、性能调优等工作流。
+- [Project-Explore-Skill](https://github.com/13eholder/Project-Explore-Skill): 可复用的大型代码库探索 Agent Skill，通过「系统边界→核心概念→架构设计→核心抽象→批判视角」五阶段流水线系统化拆解陌生项目并沉淀结构化文档。
+
 ## Featured Series
 
 ### KubeFoundation 实战 (6 posts)
-> 基于 FoundationDB 构建支撑十万级 Pod 的高性能 etcd 兼容层：从 K8s API 子集、元数据设计到压测与缓存消融。
+> 基于 FoundationDB 构建支撑 5 万节点与百万级 Pod 的高性能 Rust etcd 兼容层：从 K8s API 子集、元数据设计到压测与缓存消融。
 
 - [KubeFoundation-基于FoundationDB构建Etcd兼容层](https://13eholder.github.io/2026/11/08/kubefoundation-etcd-on-fdb/) (2026-11-08)
 - [KubeFoundation-K8S使用的Etcd api-subset 分析](https://13eholder.github.io/2026/12/03/kubefoundation-k8s-etcd-api-subset/) (2026-12-03)
