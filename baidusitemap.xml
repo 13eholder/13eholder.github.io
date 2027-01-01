@@ -1,11 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://13eholder.github.io/2026/11/28/etcd-02-api-and-features/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <loc>https://13eholder.github.io/2026/12/03/kubefoundation-k8s-etcd-api-subset/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://13eholder.github.io/2026/12/22/kubefoundation-architecture-and-workflows/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://13eholder.github.io/2026/12/30/kubefoundation-scale-benchmark-cache-ablation/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://13eholder.github.io/2026/12/22/kubefoundation-fdb-metadata-design/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://13eholder.github.io/2026/12/16/kubefoundation-k8s-etcd-benchmark/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://13eholder.github.io/2026/03/03/the-second-choice/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://13eholder.github.io/2026/11/28/etcd-02-api-and-features/</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
@@ -77,10 +97,6 @@
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://13eholder.github.io/2026/04/03/mini-lsm-week1-day2/</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
     <loc>https://13eholder.github.io/2026/04/03/mini-lsm-week1-day1/</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
@@ -93,27 +109,11 @@
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://13eholder.github.io/2026/12/30/kubefoundation-scale-benchmark-cache-ablation/</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://13eholder.github.io/2026/12/22/kubefoundation-architecture-and-workflows/</loc>
+    <loc>https://13eholder.github.io/2026/04/03/mini-lsm-week1-day2/</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://13eholder.github.io/2026/11/08/kubefoundation-etcd-on-fdb/</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://13eholder.github.io/2026/12/16/kubefoundation-k8s-etcd-benchmark/</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://13eholder.github.io/2026/12/03/kubefoundation-k8s-etcd-api-subset/</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://13eholder.github.io/2026/12/22/kubefoundation-fdb-metadata-design/</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
